@@ -1,0 +1,24 @@
+<svg viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Preview illustration of the cybersecurity micro-training series">
+  <rect width="400" height="260" fill="#F3F5F7"/>
+  <rect x="24" y="24" width="352" height="212" rx="8" fill="#FFFFFF" stroke="#D7DCE3" stroke-width="1.5"/>
+  <rect x="24" y="24" width="352" height="30" rx="8" fill="#10182B"/>
+  <text x="200" y="43" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" fill="#F3F5F7" letter-spacing="1">SESSION_LOG // MFA-HASH</text>
+
+  <rect x="48" y="72" width="140" height="98" rx="6" fill="#F3F5F7" stroke="#D7DCE3"/>
+  <circle cx="118" cy="104" r="18" fill="none" stroke="#D8A400" stroke-width="2"/>
+  <rect x="110" y="102" width="16" height="14" rx="2" fill="none" stroke="#D8A400" stroke-width="2"/>
+  <path d="M113 102v-6a5 5 0 0 1 10 0v6" fill="none" stroke="#D8A400" stroke-width="2"/>
+  <text x="118" y="140" text-anchor="middle" font-family="'Inter', sans-serif" font-size="9" fill="#10182B">MFA &amp; Access</text>
+  <text x="118" y="152" text-anchor="middle" font-family="'Inter', sans-serif" font-size="9" fill="#10182B">Control</text>
+
+  <rect x="212" y="72" width="140" height="98" rx="6" fill="#F3F5F7" stroke="#D7DCE3"/>
+  <rect x="264" y="90" width="36" height="44" rx="3" fill="none" stroke="#3E5C76" stroke-width="2"/>
+  <line x1="270" y1="102" x2="294" y2="102" stroke="#3E5C76" stroke-width="1.5"/>
+  <line x1="270" y1="110" x2="294" y2="110" stroke="#3E5C76" stroke-width="1.5"/>
+  <line x1="270" y1="118" x2="286" y2="118" stroke="#3E5C76" stroke-width="1.5"/>
+  <text x="282" y="150" text-anchor="middle" font-family="'Inter', sans-serif" font-size="9" fill="#10182B">Hashing &amp;</text>
+  <text x="282" y="162" text-anchor="middle" font-family="'Inter', sans-serif" font-size="9" fill="#10182B">Digital Signatures</text>
+
+  <rect x="48" y="188" width="304" height="30" rx="4" fill="#E4F3EC"/>
+  <text x="60" y="207" font-family="'JetBrains Mono', monospace" font-size="9" fill="#1F7A5C">STATUS: FACILITATED · PEER GROUP · WHATSAPP</text>
+</svg>

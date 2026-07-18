@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Abel Fidelis Eze</title>
+  <meta name="description" content="Get in touch with Abel Fidelis Eze.">
+  <link rel="icon" href="images/avatar.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">AFE</span>
+        <span>Abel Fidelis Eze<small>Security Ops &rarr; Cybersecurity</small></span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+      <nav class="main-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="planner.html">Planner</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <p class="eyebrow">Get In Touch</p>
+      <h1>Contact</h1>
+      <p>Have a role, a question, or feedback on this portfolio? Send a message below.</p>
+    </div>
+  </section>
+
+  <main>
+    <section class="section container">
+      <div class="contact-grid">
+
+        <div>
+          <div id="form-banner" class="form-banner" role="status"></div>
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="field">
+              <label for="name">Full name</label>
+              <input type="text" id="name" name="name" autocomplete="name">
+              <span class="error-msg"></span>
+            </div>
+            <div class="field">
+              <label for="email">Email address</label>
+              <input type="email" id="email" name="email" autocomplete="email">
+              <span class="error-msg"></span>
+            </div>
+            <div class="field">
+              <label for="phone">Phone number</label>
+              <input type="tel" id="phone" name="phone" placeholder="Digits only, e.g. 08012345678" autocomplete="tel">
+              <span class="error-msg"></span>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5"></textarea>
+              <span class="error-msg"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+          </form>
+        </div>
+
+        <div>
+          <p class="eyebrow">Direct Details</p>
+          <address>
+            <ul class="contact-list">
+              <li><span class="k">Location</span><span>Lagos, Nigeria</span></li>
+              <li><span class="k">Email</span><span>abel.fidelis@example.com</span></li>
+              <li><span class="k">Phone</span><span>+234 800 000 0000</span></li>
+              <li><span class="k">Language</span><span>English &amp; Hausa</span></li>
+            </ul>
+          </address>
+          <p class="eyebrow" style="margin-top:28px;">Elsewhere</p>
+          <ul class="tag-list">
+            <li><a href="#" class="tag">LinkedIn</a></li>
+            <li><a href="#" class="tag">GitHub</a></li>
+            <li><a href="#" class="tag">WhatsApp</a></li>
+          </ul>
+          <p style="margin-top:20px; font-size:13px; color:var(--steel-soft);">Placeholder contact details above — replace with your real email, phone number, and profile links before publishing.</p>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>&copy; <span id="year"></span> Abel Fidelis Eze. Built for the Responsive Web Development coursework.</small>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/contact.js" defer></script>
+</body>
+</html>

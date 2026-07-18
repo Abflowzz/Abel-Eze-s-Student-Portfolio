@@ -1,0 +1,13 @@
+<svg viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Profile badge placeholder for Abel Fidelis Eze">
+  <rect width="240" height="240" rx="16" fill="#10182B"/>
+  <rect x="10" y="10" width="220" height="220" rx="10" fill="none" stroke="#D8A400" stroke-width="1.5" stroke-dasharray="2 4" opacity="0.5"/>
+  <circle cx="120" cy="98" r="42" fill="#F3F5F7" opacity="0.08"/>
+  <circle cx="120" cy="98" r="42" fill="none" stroke="#D8A400" stroke-width="2"/>
+  <path d="M120 92a16 16 0 1 0 -0.001 0Z" fill="#F3F5F7"/>
+  <path d="M78 168c4-26 22-40 42-40s38 14 42 40" fill="none" stroke="#F3F5F7" stroke-width="4" stroke-linecap="round"/>
+  <text x="120" y="222" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="13" letter-spacing="3" fill="#D8A400">A · F · E</text>
+  <path d="M22 22h16M22 22v16" stroke="#D8A400" stroke-width="2" fill="none"/>
+  <path d="M218 22h-16M218 22v16" stroke="#D8A400" stroke-width="2" fill="none"/>
+  <path d="M22 218h16M22 218v-16" stroke="#D8A400" stroke-width="2" fill="none"/>
+  <path d="M218 218h-16M218 218v-16" stroke="#D8A400" stroke-width="2" fill="none"/>
+</svg>

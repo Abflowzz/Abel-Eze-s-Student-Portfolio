@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Academic Planner — Abel Fidelis Eze</title>
+  <meta name="description" content="Interactive task planner for tracking academic and training tasks.">
+  <link rel="icon" href="images/avatar.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">AFE</span>
+        <span>Abel Fidelis Eze<small>Security Ops &rarr; Cybersecurity</small></span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+      <nav class="main-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="planner.html" aria-current="page">Planner</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <p class="eyebrow">Task Board</p>
+      <h1>Academic Planner</h1>
+      <p>Track coursework, training sessions, and deadlines. Tasks are saved to this browser so the board is still here next time you visit.</p>
+    </div>
+  </section>
+
+  <main>
+    <section class="section container">
+
+      <form id="task-form" class="planner-form" novalidate>
+        <div class="field">
+          <label for="task-input">New task</label>
+          <input type="text" id="task-input" name="task" placeholder="e.g. Finish STA 111 practice questions" required>
+        </div>
+        <div class="field">
+          <label for="task-due">Due date (optional)</label>
+          <input type="date" id="task-due" name="due">
+        </div>
+        <button type="submit" class="btn btn-primary">Add Task</button>
+      </form>
+
+      <div class="board-head">
+        <span>Ticket Board</span>
+        <span id="task-count">0 / 0 complete</span>
+      </div>
+
+      <ul id="ticket-board" class="ticket-board"></ul>
+      <p id="empty-state" class="empty-state" hidden>No tasks yet — add your first one above.</p>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>&copy; <span id="year"></span> Abel Fidelis Eze. Built for the Responsive Web Development coursework.</small>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/planner.js" defer></script>
+</body>
+</html>

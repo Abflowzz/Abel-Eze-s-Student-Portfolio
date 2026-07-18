@@ -1,0 +1,33 @@
+<svg viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Preview illustration of the 30-day cybersecurity learning log">
+  <rect width="400" height="260" fill="#F3F5F7"/>
+  <rect x="24" y="24" width="352" height="212" rx="8" fill="#FFFFFF" stroke="#D7DCE3" stroke-width="1.5"/>
+  <rect x="24" y="24" width="352" height="30" rx="8" fill="#10182B"/>
+  <text x="200" y="43" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" fill="#F3F5F7" letter-spacing="1">DAY_LOG // 30-DAY CHALLENGE</text>
+
+  <g font-family="'Inter', sans-serif" font-size="8">
+    <!-- 6x5 grid of day cells -->
+  </g>
+  <g>
+    <!-- row/col generation manually -->
+  </g>
+  <!-- grid cells -->
+  <g stroke="#D7DCE3" fill="#F3F5F7">
+    <rect x="46" y="70" width="46" height="30" rx="3"/><rect x="100" y="70" width="46" height="30" rx="3"/><rect x="154" y="70" width="46" height="30" rx="3"/><rect x="208" y="70" width="46" height="30" rx="3"/><rect x="262" y="70" width="46" height="30" rx="3"/><rect x="316" y="70" width="38" height="30" rx="3"/>
+    <rect x="46" y="108" width="46" height="30" rx="3"/><rect x="100" y="108" width="46" height="30" rx="3"/><rect x="154" y="108" width="46" height="30" rx="3"/><rect x="208" y="108" width="46" height="30" rx="3"/><rect x="262" y="108" width="46" height="30" rx="3"/><rect x="316" y="108" width="38" height="30" rx="3"/>
+    <rect x="46" y="146" width="46" height="30" rx="3"/><rect x="100" y="146" width="46" height="30" rx="3"/><rect x="154" y="146" width="46" height="30" rx="3"/><rect x="208" y="146" width="46" height="30" rx="3"/><rect x="262" y="146" width="46" height="30" rx="3"/><rect x="316" y="146" width="38" height="30" rx="3"/>
+  </g>
+  <g fill="#1F7A5C">
+    <rect x="46" y="70" width="46" height="30" rx="3" opacity="0.85"/><rect x="100" y="70" width="46" height="30" rx="3" opacity="0.85"/><rect x="154" y="70" width="46" height="30" rx="3" opacity="0.85"/><rect x="208" y="70" width="46" height="30" rx="3" opacity="0.85"/>
+    <rect x="46" y="108" width="46" height="30" rx="3" opacity="0.85"/><rect x="100" y="108" width="46" height="30" rx="3" opacity="0.85"/><rect x="154" y="108" width="46" height="30" rx="3" opacity="0.85"/>
+  </g>
+  <g fill="#D8A400">
+    <rect x="262" y="108" width="46" height="30" rx="3"/>
+  </g>
+  <g fill="#FFFFFF" font-family="'JetBrains Mono', monospace" font-size="8" text-anchor="middle">
+    <text x="69" y="89">01</text><text x="123" y="89">02</text><text x="177" y="89">03</text><text x="231" y="89">04</text>
+    <text x="69" y="127">08</text><text x="123" y="127">09</text><text x="177" y="127">10</text>
+    <text x="285" y="127">11</text>
+  </g>
+  <text x="48" y="196" font-family="'Inter', sans-serif" font-size="9" fill="#10182B">Public daily log · one applied concept per entry</text>
+  <text x="48" y="212" font-family="'JetBrains Mono', monospace" font-size="8" fill="#7C93AA">#M4ACE30DAYCHALLENGE</text>
+</svg>
